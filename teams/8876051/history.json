@@ -257,18 +257,18 @@
   },
   {
    "event": 18,
-   "points": 7,
-   "total_points": 973,
-   "rank": 10181344,
-   "rank_sort": 10194077,
-   "overall_rank": 3794810,
-   "percentile_rank": 90,
-   "overall_rank_percentage": "33",
+   "points": 54,
+   "total_points": 1020,
+   "rank": 6230605,
+   "rank_sort": 6250376,
+   "overall_rank": 3590947,
+   "percentile_rank": 55,
+   "overall_rank_percentage": "31",
    "bank": 32,
    "value": 1037,
    "event_transfers": 2,
    "event_transfers_cost": 4,
-   "points_on_bench": 2
+   "points_on_bench": 11
   }
  ],
  "past": [
